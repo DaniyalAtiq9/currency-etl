@@ -1,0 +1,14 @@
+{
+  "collected_at_utc": "20261207T175127Z",
+  "requested_date": "latest",
+  "source": "frankfurter.dev",
+  "payload": {
+    "amount": 1.0,
+    "base": "USD",
+    "date": "2026-12-07",
+    "rates": {
+      "EUR": 0.92039,
+      "GBP": 0.77009
+    }
+  }
+}
